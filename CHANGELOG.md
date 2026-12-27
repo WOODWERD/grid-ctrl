@@ -1,5 +1,9 @@
 # Changelog
 
+## x0.0.10, 2026-12-27
+
+- The All WOODWERD tools menu lists every tool by the job it does.
+
 ## x0.0.9, 2026-12-27
 
 - Setup is the first step. Choose your printer, what new bins start with, and your repo, all once.
