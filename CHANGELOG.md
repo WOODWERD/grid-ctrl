@@ -1,5 +1,9 @@
 # Changelog
 
+## x0.0.12, 2026-12-27
+
+- The All WOODWERD tools menu lists Know Tools, guides to using hand tools correctly.
+
 ## x0.0.11, 2026-12-27
 
 - Tool Profiles, the community library, joins the All WOODWERD tools menu.

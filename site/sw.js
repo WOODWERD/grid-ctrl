@@ -4,7 +4,7 @@
 // Calls to api.github.com never pass through here.
 
 const PREFIX = 'grid-ctrl-';
-const CACHE = `${PREFIX}x0.0.11`; // the version, also in the page footers and CHANGELOG.md
+const CACHE = `${PREFIX}x0.0.12`; // the version, also in the page footers and CHANGELOG.md
 const FILES = [
   './',
   'index.html',
