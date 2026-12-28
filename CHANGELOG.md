@@ -1,5 +1,10 @@
 # Changelog
 
+## x0.0.13, 2026-12-28
+
+- The page says in plain text what Grid Ctrl does, under the app, and its title and description say what it is for, so
+  searches and AI assistants can find it.
+
 ## x0.0.12, 2026-12-27
 
 - The All WOODWERD tools menu lists Know Tools, guides to using hand tools correctly.

@@ -1,10 +1,10 @@
 # Grid Ctrl
 
-**Gridfinity bins shaped to your tools, with no CAD, in your browser.**
+**Make custom Gridfinity bins shaped to your tools, with no CAD, in your browser.**
 
-Open a traced tool, choose how it sits, and print.
+Open a tool traced from a photo, or an SVG, choose how it sits, and download an STL or a Bambu Studio file.
 
-**[Open Grid Ctrl](https://woodwerd.github.io/grid-ctrl/)** · [User guide](https://woodwerd.github.io/grid-ctrl/guide.html)
+**[Open Grid Ctrl](https://woodwerd.github.io/grid-ctrl/)** · [User guide](https://woodwerd.github.io/grid-ctrl/guide.html) · [From photo to Gridfinity bin](https://woodwerd.github.io/photo-to-gridfinity-bin.html)
 
 > An early test version. The shapes are checked by the tests, but only one test print has been made and its fit has not been recorded yet. Print a small one first.
 
