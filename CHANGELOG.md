@@ -1,5 +1,9 @@
 # Changelog
 
+## x0.0.11, 2026-12-27
+
+- Tool Profiles, the community library, joins the All WOODWERD tools menu.
+
 ## x0.0.10, 2026-12-27
 
 - The All WOODWERD tools menu lists every tool by the job it does.
