@@ -1,5 +1,10 @@
 # Changelog
 
+## x0.0.16, 2026-12-31
+
+- The user guide shows every step: marked screenshots of each section, on a phone or a computer, light or dark, and
+  pictures of the same bin at each depth and with each kind of finger access.
+
 ## x0.0.15, 2026-12-29
 
 - The All WOODWERD tools menu lists Know 3D Printing under Know it, in place of the Support-free library.

@@ -312,7 +312,7 @@
         <div class="brand">
           <h1>Grid Ctrl</h1>
           <span class="by">A traced tool in, a printable bin out</span>
-          <span class="by mono">· x0.0.15</span>
+          <span class="by mono">· x0.0.16</span>
         </div>
         <div class="leds">
           <a href="./" class="guidelink">Open Grid Ctrl</a>
@@ -346,98 +346,467 @@
 
       <main class="guide">
         <section class="card">
-          <h2>What it does</h2>
+          <h2>What you see</h2>
           <p>
-            Grid Ctrl cuts the shape of one of your tools into a Gridfinity bin and gives you a file to print. You
-            choose the size, depth, offset and finger access. No CAD needed.
+            Grid Ctrl cuts the shape of one of your tools into a Gridfinity bin and gives you a file to print. No CAD
+            needed. The numbers in each list match the numbers on the picture beside or below it.
           </p>
+          <ol class="marks">
+            <li><b>The bin.</b> It changes as you work. Drag to turn it. The gray shape is your tool.</li>
+            <li><b>Its size</b>, in Gridfinity squares and millimeters.</li>
+            <li><b>Setup.</b> Your printer, once.</li>
+            <li>
+              <b>The settings.</b> Each heading shows what it is set to. Select one to change it; the others close to
+              keep the list short.
+            </li>
+            <li><b>Save.</b> Download the file to print.</li>
+          </ol>
+          <figure>
+            <picture class="on-light"
+              ><source media="(max-width: 700px)" srcset="guide/all.phone-light.webp" width="358" height="1364" />
+              <img
+                src="guide/all.desk-light.webp"
+                width="1138"
+                height="753"
+                loading="lazy"
+                alt="Grid Ctrl with pliers in a bin. The preview, its size, Setup, the settings and Save are marked" /></picture
+            ><picture class="on-dark"
+              ><source media="(max-width: 700px)" srcset="guide/all.phone-dark.webp" width="358" height="1364" />
+              <img
+                src="guide/all.desk-dark.webp"
+                width="1138"
+                height="753"
+                loading="lazy"
+                alt="Grid Ctrl with pliers in a bin. The preview, its size, Setup, the settings and Save are marked"
+            /></picture>
+          </figure>
         </section>
         <section class="card">
-          <h2>Set it up once</h2>
-          <p>
-            Setup is the first step, and Grid Ctrl remembers it on this device. Choose your printer there. If a bin is
-            too big for it, a yellow note says which printers it fits and what would make it fit yours.
-          </p>
-          <p>
-            Setup also holds the offset, stacking lip and magnet holes new bins start with, and your private GitHub
-            repo, if you use one. Trace Ctrl shares that connection, so you only connect once.
-            <a href="https://woodwerd.github.io/github.html">Making the repo and token</a> covers the rest.
-          </p>
+          <h2>1. Set it up once</h2>
+          <div class="side">
+            <div>
+              <ol class="marks">
+                <li>
+                  <b>Your printer.</b> If a bin is too big for it, a yellow note says which printers it fits and what
+                  would make it fit yours.
+                </li>
+                <li><b>Usual offset</b>, the gap around a tool in new bins.</li>
+                <li><b>Lip and magnets</b> new bins start with.</li>
+                <li>
+                  <b>Connect my repo</b>, if you use a private GitHub repo. Trace Ctrl shares it, so you only connect
+                  once.
+                </li>
+              </ol>
+              <p>
+                Grid Ctrl remembers all of this on this device.
+                <a href="https://woodwerd.github.io/github.html">Making the repo and token</a> covers the rest.
+              </p>
+            </div>
+            <figure>
+              <picture class="on-light"
+                ><source media="(max-width: 700px)" srcset="guide/setup.phone-light.webp" width="358" height="514" />
+                <img
+                  src="guide/setup.desk-light.webp"
+                  width="377"
+                  height="496"
+                  loading="lazy"
+                  alt="The Setup section. The printer, the usual offset, the lip and magnet boxes and Connect my repo are marked" /></picture
+              ><picture class="on-dark"
+                ><source media="(max-width: 700px)" srcset="guide/setup.phone-dark.webp" width="358" height="514" />
+                <img
+                  src="guide/setup.desk-dark.webp"
+                  width="377"
+                  height="496"
+                  loading="lazy"
+                  alt="The Setup section. The printer, the usual offset, the lip and magnet boxes and Connect my repo are marked"
+              /></picture>
+            </figure>
+          </div>
         </section>
         <section class="card">
-          <h2>Get the tool in</h2>
-          <p>
-            Trace the tool in <a href="../trace-ctrl/">Trace Ctrl</a>, then either choose it from your saved tools, or
-            save its tool file there and open it here. An SVG sized in millimeters works too.
-          </p>
-          <p>To see your saved tools, connect the private repo Trace Ctrl saves to, in Setup.</p>
+          <h2>2. Get the tool in</h2>
+          <div class="side">
+            <div>
+              <ol class="marks">
+                <li>
+                  <b>Open a traced tool.</b> Choose the tool file you saved in
+                  <a href="../trace-ctrl/guide.html">Trace Ctrl</a>. If you pressed Make a bin there, the tool is
+                  already open. An SVG sized in millimeters works too.
+                </li>
+                <li>
+                  <b>Measured length.</b> Check it with a ruler, end to end. If it's different, type yours and the
+                  outline is resized to match.
+                </li>
+                <li><b>Thickness</b> at the thickest point, lying the way you photographed it.</li>
+                <li><b>Add another tool</b> puts the next one in the same bin.</li>
+              </ol>
+              <p>With your repo connected, your saved tools are listed here to pick from.</p>
+            </div>
+            <figure>
+              <picture class="on-light"
+                ><source media="(max-width: 700px)" srcset="guide/tool.phone-light.webp" width="358" height="501" />
+                <img
+                  src="guide/tool.desk-light.webp"
+                  width="377"
+                  height="458"
+                  loading="lazy"
+                  alt="The Tool section. Open a traced tool, the length, the thickness and Add another tool are marked" /></picture
+              ><picture class="on-dark"
+                ><source media="(max-width: 700px)" srcset="guide/tool.phone-dark.webp" width="358" height="501" />
+                <img
+                  src="guide/tool.desk-dark.webp"
+                  width="377"
+                  height="458"
+                  loading="lazy"
+                  alt="The Tool section. Open a traced tool, the length, the thickness and Add another tool are marked"
+              /></picture>
+            </figure>
+          </div>
         </section>
         <section class="card">
-          <h2>Check the size</h2>
-          <p>
-            Measure the tool end to end with a ruler. If the length on the page is different, type yours and the outline
-            is resized to match. Then type the thickness at its thickest point, lying the way you photographed it.
-          </p>
-        </section>
-        <section class="card">
-          <h2>Put a set in one bin</h2>
-          <p>
-            Open a set traced from one photo and the tools keep the places they had. Or select Add another tool, then
-            open tools one at a time and each lands beside the others. You can also pick several files at once. A bin
-            holds up to 24.
-          </p>
-          <ul>
-            <li>Select a tool by its button or by tapping it in the preview. The controls then change that one.</li>
-            <li>Drag a tool in the preview to move it. Drag anywhere else to turn the view.</li>
+          <h2>3. Put a set in one bin</h2>
+          <ol class="marks">
+            <li><b>Choose a tool</b> here, or tap it in the preview. The controls then change that one.</li>
+            <li><b>The arrows</b> move it 1 mm. Or drag it in the preview. Drag anywhere else to turn the view.</li>
             <li><b>Line them up</b> straightens the tools and puts them in a row, with room for a finger between.</li>
-            <li>
-              Leave at least 1.6 mm of wall between pockets. A thinner wall would snap, so it is left out and the two
-              pockets are joined.
-            </li>
-          </ul>
-        </section>
-        <section class="card">
-          <h2>Choose the bin</h2>
-          <p>Each heading shows what it is set to. Select one to change it; the others close to keep the list short.</p>
-          <ul>
-            <li>
-              <b>Box size</b> starts at the smallest box that fits the tool with room for fingers. Each square is 42 mm
-              and each step of height is 7 mm.
-            </li>
-            <li>
-              <b>Stacking lip</b> lets another bin sit on top. It takes 1 mm more from each side, so removing it
-              sometimes saves a row of squares. A tool that stands above the bin is in the way, and a yellow note says
-              how deep it has to sit.
-            </li>
-            <li><b>Magnet holes</b> are 6.5 mm wide and 2.4 mm deep, for 6 × 2 mm magnets.</li>
-            <li><b>Depth</b> is how far the tool sits into the bin.</li>
-            <li>
-              <b>Offset</b> is the gap around the tool. Start at 0.5 mm. Go up if the tool binds and down if it rattles.
-            </li>
-            <li>
-              <b>Finger access</b> adds one or two grips across the tool. Press to tip lowers the floor under one end,
-              so pressing it lifts the other.
-            </li>
-          </ul>
-        </section>
-        <section class="card">
-          <h2>Save it for later</h2>
+          </ol>
+          <figure>
+            <picture class="on-light"
+              ><source media="(max-width: 700px)" srcset="guide/set.phone-light.webp" width="358" height="633" />
+              <img
+                src="guide/set.desk-light.webp"
+                width="1138"
+                height="760"
+                loading="lazy"
+                alt="Two crimping tools in one bin, with the Layout section open. The tool buttons, the arrows and Line them up are marked" /></picture
+            ><picture class="on-dark"
+              ><source media="(max-width: 700px)" srcset="guide/set.phone-dark.webp" width="358" height="633" />
+              <img
+                src="guide/set.desk-dark.webp"
+                width="1138"
+                height="760"
+                loading="lazy"
+                alt="Two crimping tools in one bin, with the Layout section open. The tool buttons, the arrows and Line them up are marked"
+            /></picture>
+          </figure>
           <p>
-            Save this bin keeps the bin and all its settings in your private repo. Set one up on your phone, then open
-            Grid Ctrl on your computer, pick it under Bins, and download it there. Saving again under the same name
-            replaces it, and GitHub keeps the earlier version.
+            Open a set traced from one photo and the tools keep the places they had. Or select Add another tool and open
+            them one at a time, or pick several files at once. A bin holds up to 24.
+          </p>
+          <p>
+            Leave at least 1.6 mm of wall between pockets. A thinner wall would snap, so it is left out and the two
+            pockets are joined.
           </p>
         </section>
         <section class="card">
-          <h2>Print it</h2>
+          <h2>4. Box size</h2>
+          <div class="side">
+            <div>
+              <ol class="marks">
+                <li>
+                  <b>Wide, long and high.</b> It starts at the smallest box that fits the tool with room for fingers.
+                  Each square is 42 mm and each step of height is 7 mm.
+                </li>
+                <li>
+                  <b>Stacking lip</b> lets another bin sit on top. It takes 1 mm more from each side, so removing it
+                  sometimes saves a row of squares.
+                </li>
+                <li><b>Magnet holes</b> are 6.5 mm wide and 2.4 mm deep, for 6 × 2 mm magnets.</li>
+              </ol>
+              <p>
+                A tool that stands above the bin is in the way of stacking. A yellow note says how deep it has to sit,
+                and <b>Make it stackable</b> sets that for you.
+              </p>
+            </div>
+            <figure>
+              <picture class="on-light"
+                ><source media="(max-width: 700px)" srcset="guide/box.phone-light.webp" width="358" height="252" />
+                <img
+                  src="guide/box.desk-light.webp"
+                  width="377"
+                  height="242"
+                  loading="lazy"
+                  alt="The Box size section. The size buttons, the stacking lip and the magnet holes are marked" /></picture
+              ><picture class="on-dark"
+                ><source media="(max-width: 700px)" srcset="guide/box.phone-dark.webp" width="358" height="252" />
+                <img
+                  src="guide/box.desk-dark.webp"
+                  width="377"
+                  height="242"
+                  loading="lazy"
+                  alt="The Box size section. The size buttons, the stacking lip and the magnet holes are marked"
+              /></picture>
+            </figure>
+          </div>
+        </section>
+        <section class="card">
+          <h2>5. Depth</h2>
+          <div class="side">
+            <div>
+              <ol class="marks">
+                <li><b>Pick one of three</b>, shown below.</li>
+                <li><b>Or slide</b> to any depth. The line under it says how far the tool stands above the top.</li>
+              </ol>
+            </div>
+            <figure>
+              <picture class="on-light"
+                ><source media="(max-width: 700px)" srcset="guide/depth.phone-light.webp" width="358" height="199" />
+                <img
+                  src="guide/depth.desk-light.webp"
+                  width="377"
+                  height="191"
+                  loading="lazy"
+                  alt="The Depth section. The three choices and the slider are marked" /></picture
+              ><picture class="on-dark"
+                ><source media="(max-width: 700px)" srcset="guide/depth.phone-dark.webp" width="358" height="199" />
+                <img
+                  src="guide/depth.desk-dark.webp"
+                  width="377"
+                  height="191"
+                  loading="lazy"
+                  alt="The Depth section. The three choices and the slider are marked"
+              /></picture>
+            </figure>
+          </div>
+          <div class="looks">
+            <figure>
+              <picture class="on-light"
+                ><img
+                  src="guide/depth-0.5.light.webp"
+                  width="469"
+                  height="381"
+                  loading="lazy"
+                  alt="Pliers standing well above the bin" /></picture
+              ><picture class="on-dark"
+                ><img
+                  src="guide/depth-0.5.dark.webp"
+                  width="469"
+                  height="381"
+                  loading="lazy"
+                  alt="Pliers standing well above the bin"
+              /></picture>
+              <figcaption><b>Half in.</b> Easy to grab.</figcaption>
+            </figure>
+            <figure>
+              <picture class="on-light"
+                ><img
+                  src="guide/depth-0.67.light.webp"
+                  width="469"
+                  height="381"
+                  loading="lazy"
+                  alt="Pliers standing a little above the bin" /></picture
+              ><picture class="on-dark"
+                ><img
+                  src="guide/depth-0.67.dark.webp"
+                  width="469"
+                  height="381"
+                  loading="lazy"
+                  alt="Pliers standing a little above the bin"
+              /></picture>
+              <figcaption><b>Two thirds in.</b> Where it starts.</figcaption>
+            </figure>
+            <figure>
+              <picture class="on-light"
+                ><img
+                  src="guide/depth-1.light.webp"
+                  width="469"
+                  height="381"
+                  loading="lazy"
+                  alt="Pliers flush with the top of the bin" /></picture
+              ><picture class="on-dark"
+                ><img
+                  src="guide/depth-1.dark.webp"
+                  width="469"
+                  height="381"
+                  loading="lazy"
+                  alt="Pliers flush with the top of the bin"
+              /></picture>
+              <figcaption><b>Level with top.</b> Another bin can stack on it.</figcaption>
+            </figure>
+          </div>
+        </section>
+        <section class="card">
+          <h2>6. Offset</h2>
+          <div class="side">
+            <div>
+              <ol class="marks">
+                <li><b>Snug, Normal or Loose</b> is the gap left all the way around the tool: 0.3, 0.5 or 1 mm.</li>
+                <li><b>Or slide</b> to any gap. Start at 0.5 mm. Go up if the tool binds and down if it rattles.</li>
+              </ol>
+              <p>Print a small tool first to find the offset you like.</p>
+            </div>
+            <figure>
+              <picture class="on-light"
+                ><source media="(max-width: 700px)" srcset="guide/offset.phone-light.webp" width="358" height="219" />
+                <img
+                  src="guide/offset.desk-light.webp"
+                  width="377"
+                  height="211"
+                  loading="lazy"
+                  alt="The Offset section. Snug, Normal and Loose, and the slider, are marked" /></picture
+              ><picture class="on-dark"
+                ><source media="(max-width: 700px)" srcset="guide/offset.phone-dark.webp" width="358" height="219" />
+                <img
+                  src="guide/offset.desk-dark.webp"
+                  width="377"
+                  height="211"
+                  loading="lazy"
+                  alt="The Offset section. Snug, Normal and Loose, and the slider, are marked"
+              /></picture>
+            </figure>
+          </div>
+        </section>
+        <section class="card">
+          <h2>7. Finger access</h2>
+          <div class="side">
+            <div>
+              <ol class="marks">
+                <li><b>Pick a kind</b>, shown below.</li>
+                <li><b>Where along the tool</b> the grip sits.</li>
+                <li><b>Finger width</b>, for bigger or smaller hands.</li>
+                <li><b>Left, right or both sides.</b></li>
+              </ol>
+            </div>
+            <figure>
+              <picture class="on-light"
+                ><source media="(max-width: 700px)" srcset="guide/access.phone-light.webp" width="358" height="400" />
+                <img
+                  src="guide/access.desk-light.webp"
+                  width="377"
+                  height="376"
+                  loading="lazy"
+                  alt="The Finger access section. The four kinds, the position, the finger width and the sides are marked" /></picture
+              ><picture class="on-dark"
+                ><source media="(max-width: 700px)" srcset="guide/access.phone-dark.webp" width="358" height="400" />
+                <img
+                  src="guide/access.desk-dark.webp"
+                  width="377"
+                  height="376"
+                  loading="lazy"
+                  alt="The Finger access section. The four kinds, the position, the finger width and the sides are marked"
+              /></picture>
+            </figure>
+          </div>
+          <div class="looks" style="--across: 2; --across-phone: 2">
+            <figure>
+              <picture class="on-light"
+                ><img
+                  src="guide/access-none.light.webp"
+                  width="469"
+                  height="381"
+                  loading="lazy"
+                  alt="A bin with only the shape of the pliers cut out" /></picture
+              ><picture class="on-dark"
+                ><img
+                  src="guide/access-none.dark.webp"
+                  width="469"
+                  height="381"
+                  loading="lazy"
+                  alt="A bin with only the shape of the pliers cut out"
+              /></picture>
+              <figcaption><b>None.</b> For a tool that stands well above the bin.</figcaption>
+            </figure>
+            <figure>
+              <picture class="on-light"
+                ><img
+                  src="guide/access-middle.light.webp"
+                  width="469"
+                  height="381"
+                  loading="lazy"
+                  alt="A bin with one round grip across the middle of the pliers" /></picture
+              ><picture class="on-dark"
+                ><img
+                  src="guide/access-middle.dark.webp"
+                  width="469"
+                  height="381"
+                  loading="lazy"
+                  alt="A bin with one round grip across the middle of the pliers"
+              /></picture>
+              <figcaption><b>One grip.</b> Pinch the tool in the middle.</figcaption>
+            </figure>
+            <figure>
+              <picture class="on-light"
+                ><img
+                  src="guide/access-ends.light.webp"
+                  width="469"
+                  height="381"
+                  loading="lazy"
+                  alt="A wider bin with a grip near each end of the pliers" /></picture
+              ><picture class="on-dark"
+                ><img
+                  src="guide/access-ends.dark.webp"
+                  width="469"
+                  height="381"
+                  loading="lazy"
+                  alt="A wider bin with a grip near each end of the pliers"
+              /></picture>
+              <figcaption>
+                <b>Two grips.</b> Lift a long tool with both hands. The bin can grow to make room.
+              </figcaption>
+            </figure>
+            <figure>
+              <picture class="on-light"
+                ><img
+                  src="guide/access-tip.light.webp"
+                  width="469"
+                  height="381"
+                  loading="lazy"
+                  alt="A bin with a deeper floor under the handles" /></picture
+              ><picture class="on-dark"
+                ><img
+                  src="guide/access-tip.dark.webp"
+                  width="469"
+                  height="381"
+                  loading="lazy"
+                  alt="A bin with a deeper floor under the handles"
+              /></picture>
+              <figcaption>
+                <b>Press to tip.</b> The floor is lower under one end, so pressing it lifts the other.
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+        <section class="card">
+          <h2>8. Save and print</h2>
+          <div class="side">
+            <div>
+              <ol class="marks">
+                <li>
+                  <b>Download for Bambu Studio</b> gives you a project with the bin on the plate, feet down, and no
+                  supports needed.
+                </li>
+                <li><b>Download STL</b> is the same bin with no print settings, for any other slicer.</li>
+                <li><b>Save this bin</b> keeps the bin and all its settings in your private repo.</li>
+              </ol>
+            </div>
+            <figure>
+              <picture class="on-light"
+                ><source media="(max-width: 700px)" srcset="guide/save.phone-light.webp" width="358" height="306" />
+                <img
+                  src="guide/save.desk-light.webp"
+                  width="377"
+                  height="279"
+                  loading="lazy"
+                  alt="The Save section. Download for Bambu Studio, Download STL and Save this bin are marked" /></picture
+              ><picture class="on-dark"
+                ><source media="(max-width: 700px)" srcset="guide/save.phone-dark.webp" width="358" height="306" />
+                <img
+                  src="guide/save.desk-dark.webp"
+                  width="377"
+                  height="279"
+                  loading="lazy"
+                  alt="The Save section. Download for Bambu Studio, Download STL and Save this bin are marked"
+              /></picture>
+            </figure>
+          </div>
           <p>
-            Download for Bambu Studio gives you a project with the bin on the plate, feet down, and no supports needed.
-            It is set up for the printer you chose, with a 0.4 mm nozzle, PLA Basic and 0.20 mm layers, and the brim
-            off. Change the filament or nozzle in Bambu Studio if yours is different.
+            The Bambu Studio file is set up for the printer you chose, with a 0.4 mm nozzle, PLA Basic and 0.20 mm
+            layers, and the brim off. Change the filament or nozzle in Bambu Studio if yours is different. A bin that
+            nearly fills the plate has no room for a brim, so keep it off.
           </p>
           <p>
-            The STL is the same bin with no print settings, for any other slicer. A bin that nearly fills the plate has
-            no room for a brim, so keep it off. Print a small tool first to find the offset you like.
+            Set a bin up on your phone and save it, then open Grid Ctrl on your computer, pick it under Bins, and
+            download it there. Saving again under the same name replaces it, and GitHub keeps the earlier version.
           </p>
         </section>
       </main>
@@ -554,7 +923,7 @@
           >
         </div>
         <p>
-          <b>Grid Ctrl x0.0.15</b> · <a href="./">Open Grid Ctrl</a> ·
+          <b>Grid Ctrl x0.0.16</b> · <a href="./">Open Grid Ctrl</a> ·
           <a href="https://github.com/WOODWERD/grid-ctrl">Source code</a> ·
           <a href="https://github.com/WOODWERD/grid-ctrl/blob/main/LICENSE">AGPL-3.0 license</a> · by WOODWERD LLC
         </p>
